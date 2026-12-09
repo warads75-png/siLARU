@@ -5,6 +5,20 @@ import type {
   PeriodKey,
 } from '../types/bindu';
 
+// ==========================================
+// KONFIGURASI APLIKASI SILARU KOTA KUPANG
+// ==========================================
+
+// Batas maksimal upload berkas: 5 MB
+export const MAX_FILE_SIZE_BYTES = 5 * 1024 * 1024;
+
+// Dasar hukum
+export const LEGAL_BASIS_TEXT =
+  'Ketentuan peraturan perundang-undangan yang berlaku terkait Guru dan Tunjangan Profesi Guru';
+
+// Gambar utama halaman beranda
+export const HERO_IMAGE_URL = '';
+
 // Daftar sekolah
 export const ALL_SCHOOLS: string[] = [];
 
@@ -46,14 +60,14 @@ export const KECAMATAN_BASE_CHART: Record<
     tidakLengkap: number;
   }
 > = {
-  'Oebobo': { sudah: 0, belum: 0, tidakLengkap: 0 },
+  Oebobo: { sudah: 0, belum: 0, tidakLengkap: 0 },
   'Kelapa Lima': { sudah: 0, belum: 0, tidakLengkap: 0 },
-  'Maulafa': { sudah: 0, belum: 0, tidakLengkap: 0 },
-  'Alak': { sudah: 0, belum: 0, tidakLengkap: 0 },
-  'Sikumana': { sudah: 0, belum: 0, tidakLengkap: 0 },
+  Maulafa: { sudah: 0, belum: 0, tidakLengkap: 0 },
+  Alak: { sudah: 0, belum: 0, tidakLengkap: 0 },
+  Sikumana: { sudah: 0, belum: 0, tidakLengkap: 0 },
   'Kota Lama': { sudah: 0, belum: 0, tidakLengkap: 0 },
   'Kota Raja': { sudah: 0, belum: 0, tidakLengkap: 0 },
-  'Tarus': { sudah: 0, belum: 0, tidakLengkap: 0 },
+  Tarus: { sudah: 0, belum: 0, tidakLengkap: 0 },
 };
 
 // Data tren mingguan awal
