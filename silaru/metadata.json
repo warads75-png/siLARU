@@ -1,0 +1,6 @@
+{
+  "name": "BINDU KOTA KUPANG",
+  "description": "Bimbingan Terpadu - Sistem Laporan Sertifikasi Guru (TPG) Dinas Pendidikan dan Kebudayaan Kota Kupang, NTT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
